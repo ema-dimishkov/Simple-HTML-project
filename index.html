@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Example</title>
+
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <style>
+        .custom-background {
+            background-color: #0e151c;
+            color: white; 
+        }
+
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("wallhaven-rr676j_1920x1200.png");
+            height: 50vh; 
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: relative;
+            margin-bottom: 30px; 
+        }
+
+        .hero-text {
+            text-align: center;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+        }
+
+        .table-dark th {
+            background-color: #242c3c; 
+            color: white; 
+            text-align: center; 
+            font-weight: bold; 
+            border: 2px solid #000; 
+        }
+
+        .table-bordered {
+            border: 2px solid #000; 
+            margin-bottom: 30px;
+        }
+
+        .table-bordered th,
+        .table-bordered td {
+            border: 2px solid #000; 
+            padding: 15px; 
+        }
+
+        .table-bordered tbody tr:nth-child(odd) {
+            background-color: #1c232d; 
+        }
+
+        .table-bordered tbody tr:nth-child(even) {
+            background-color: #2a2f36; 
+        }
+
+        .table-bordered tbody tr:hover {
+            background-color: #3b4046; 
+            color: white;
+        }
+
+        .table-bordered tbody td {
+            background-color: #fff; 
+        }
+
+        .table-bordered thead th {
+            background-color: #242c3c; 
+        }
+
+       
+        .carousel {
+            margin: 30px auto; 
+            width: 100%; 
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            margin-bottom: 20px; 
+        }
+
+       
+        .card {
+            background-color: #121e27;
+            color: white; 
+            margin-bottom: 30px; 
+        }
+
+        .card-body p {
+            margin-bottom: 20px; 
+        }
+    </style>
+</head>
+
+<body class="custom-background">
+
+    <nav class="navbar navbar-expand-sm bg-light navbar-light mb-3">
+        <div class="container-fluid">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Active</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Link 1</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Link 2</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Disabled</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-text">
+            <h1>I am Ema Dimishkov</h1>
+            <p>And I'm a Full-Stack Developer</p>
+            <button type="button" class="btn btn-danger">Danger</button>
+        </div>
+    </div>
+
+    <div class="container mt-3">
+        <p class="h1">Welcome to my App</p>
+
+        <!-- Card for Carousel and Table -->
+        <div class="card">
+            <div class="card-body">
+                <p class="h3">Contents</p>
+                
+                <!-- Carousel -->
+                <div id="demo" class="carousel slide" data-bs-ride="carousel">
+                    <!-- Indicators/dots -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <!-- The slideshow/carousel -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="wallhaven-4l69p2_1920x1200.png" alt="Los Angeles" class="d-block w-100" style="height: 400px; object-fit: cover;">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="wallhaven-nkpoqd_1920x1200.png" alt="Chicago" class="d-block w-100" style="height: 400px; object-fit: cover;">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="wallhaven-rr676j_1920x1200.png" alt="New York" class="d-block w-100" style="height: 400px; object-fit: cover;">
+                        </div>
+                    </div>
+
+                    <!-- Left and right controls/icons -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+
+                <p class="lead fw-bold">
+                    As a full-stack developer, I am passionate about building responsive and user-friendly web applications.<br>
+                    With a solid foundation in both front-end and back-end technologies, I enjoy tackling complex challenges and turning ideas into functional solutions.<br>
+                    I believe in the importance of clean code, efficient algorithms, and the user experience, which drives my commitment to continuous learning and improvement in my craft.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
